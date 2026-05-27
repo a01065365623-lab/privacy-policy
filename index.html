@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – K-Brain Games Lab</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: rgba(255,255,255,0.1);
+      --accent: #6366f1;
+      --accent2: #818cf8;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', 'Noto Sans KR', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding: 0 16px 80px;
+    }
+    header {
+      text-align: center;
+      padding: 56px 16px 36px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 36px;
+    }
+    .logo { font-size: 2rem; font-weight: 800; color: #fff; letter-spacing: 1px; }
+    .logo span { color: var(--accent2); }
+    header p { color: var(--muted); margin-top: 8px; font-size: 0.9rem; }
+    .apps-badge {
+      display: flex; justify-content: center; gap: 10px; margin-top: 16px; flex-wrap: wrap;
+    }
+    .badge {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 20px; padding: 4px 16px; font-size: 0.85rem; color: var(--accent2);
+    }
+    .lang-tabs {
+      display: flex; justify-content: center; gap: 12px; margin-bottom: 40px;
+    }
+    .lang-tabs button {
+      background: var(--card); color: var(--muted);
+      border: 1px solid var(--border); border-radius: 24px;
+      padding: 9px 32px; font-size: 0.95rem; cursor: pointer; transition: all 0.2s;
+    }
+    .lang-tabs button.active {
+      background: var(--accent); color: #fff; border-color: var(--accent);
+    }
+    .content { display: none; max-width: 780px; margin: 0 auto; }
+    .content.active { display: block; }
+    section {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 26px 30px; margin-bottom: 18px;
+    }
+    h2 {
+      font-size: 1.05rem; color: #fff; margin-bottom: 12px;
+      padding-bottom: 10px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; gap: 8px;
+    }
+    h2 .num {
+      background: var(--accent); color: #fff;
+      border-radius: 50%; width: 22px; height: 22px;
+      font-size: 0.78rem; display: inline-flex;
+      align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    p { font-size: 0.95rem; color: var(--text); }
+    p + p { margin-top: 10px; }
+    ul { padding-left: 20px; margin-top: 10px; }
+    li { font-size: 0.95rem; margin-bottom: 5px; }
+    a { color: #93c5fd; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .table-wrap { overflow-x: auto; margin-top: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    th {
+      background: rgba(99,102,241,0.2); color: var(--accent2);
+      padding: 10px 14px; text-align: left; font-weight: 600;
+    }
+    td { padding: 10px 14px; border-top: 1px solid var(--border); }
+    .updated {
+      text-align: center; color: var(--muted); font-size: 0.82rem; margin-top: 44px;
+    }
+    @media (max-width: 480px) {
+      section { padding: 20px 18px; }
+      .logo { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">K-Brain <span>Games Lab</span></div>
+  <p>Privacy Policy &nbsp;/&nbsp; 개인정보처리방침</p>
+  <div class="apps-badge">
+    <span class="badge">🧩 Lexfall</span>
+    <span class="badge">💬 Wedi</span>
+  </div>
+</header>
+
+<div class="lang-tabs">
+  <button class="active" onclick="setLang('en', this)">English</button>
+  <button onclick="setLang('ko', this)">한국어</button>
+</div>
+
+<!-- ════════════════════════ ENGLISH ════════════════════════ -->
+<div id="en" class="content active">
+
+  <section>
+    <h2><span class="num">1</span> About This Policy</h2>
+    <p>
+      K-Brain Games Lab ("we," "our," or "us") develops and operates mobile applications,
+      including <strong>Lexfall</strong> and <strong>Wedi</strong>.
+      This Privacy Policy explains what information is collected when you use our apps and how it is used.
+    </p>
+    <p>
+      We are committed to protecting your privacy. Our apps do not require account registration
+      and do not transmit personal data to our own servers.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span> Information We Collect</h2>
+    <p>Our apps do <strong>not</strong> directly collect or store personal data on our servers.</p>
+    <p>
+      Our apps use <strong>Google AdMob</strong> to display advertisements. AdMob may
+      automatically collect the following device information to serve ads:
+    </p>
+    <ul>
+      <li>Device identifiers (e.g., Android Advertising ID)</li>
+      <li>Device model, OS version, and language settings</li>
+      <li>IP address and approximate location</li>
+      <li>App usage and interaction data for ad relevance</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span> Apps &amp; Advertising</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>App</th><th>Ad Types Used</th><th>Ad Network</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Lexfall</td><td>Banner, Interstitial</td><td>Google AdMob</td></tr>
+          <tr><td>Wedi</td><td>Banner, Interstitial</td><td>Google AdMob</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span> How Information Is Used</h2>
+    <p>Device information collected by AdMob is used solely to:</p>
+    <ul>
+      <li>Display relevant advertisements within our apps</li>
+      <li>Measure ad performance and prevent invalid traffic</li>
+    </ul>
+    <p>
+      We do not sell, trade, or share your personal information with any third parties
+      beyond what is required for AdMob to function.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span> Third-Party Services</h2>
+    <p>Our apps integrate the following third-party advertising service:</p>
+    <ul>
+      <li>
+        <strong>Google AdMob</strong> — Ad platform by Google LLC<br />
+        Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>
+      </li>
+    </ul>
+    <p>
+      Google's data practices are governed by their own privacy policy.
+      We encourage you to review it.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span> Your Choices</h2>
+    <p>You can opt out of personalized advertising at any time:</p>
+    <ul>
+      <li>
+        <strong>Android:</strong> Settings → Google → Ads → Delete advertising ID
+      </li>
+      <li>
+        Visit <a href="https://adssettings.google.com" target="_blank">adssettings.google.com</a>
+        to manage your ad preferences
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span> Children's Privacy</h2>
+    <p>
+      Our apps are not directed to children under 13. We do not knowingly collect
+      personal information from children. If you believe a child has provided personal
+      information through our apps, please contact us immediately.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span> Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Changes will be posted on this page
+      with a revised effective date. Continued use of our apps after changes constitutes
+      acceptance of the updated policy.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">9</span> Contact Us</h2>
+    <p>
+      For questions or concerns regarding this Privacy Policy, contact us at:<br /><br />
+      <strong>K-Brain Games Lab</strong><br />
+      Email: <a href="mailto:a01065365623@gmail.com">a01065365623@gmail.com</a>
+    </p>
+  </section>
+
+  <p class="updated">Effective Date: May 27, 2025</p>
+</div>
+
+<!-- ════════════════════════ 한국어 ════════════════════════ -->
+<div id="ko" class="content">
+
+  <section>
+    <h2><span class="num">1</span> 방침 개요</h2>
+    <p>
+      K-Brain Games Lab(이하 "당사")은 <strong>Lexfall</strong>과 <strong>Wedi</strong>를 포함한
+      모바일 앱을 개발 및 운영합니다. 본 개인정보처리방침은 앱 이용 시 수집되는 정보와
+      그 사용 방법을 설명합니다.
+    </p>
+    <p>
+      당사 앱은 회원가입이 불필요하며, 이용자의 개인정보를 당사 서버로 전송하지 않습니다.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span> 수집하는 정보</h2>
+    <p>당사 앱은 이용자의 개인정보를 당사 서버에 직접 수집하거나 저장하지 <strong>않습니다</strong>.</p>
+    <p>
+      당사 앱은 광고 표시를 위해 <strong>Google AdMob</strong>을 사용하며,
+      AdMob은 광고 제공을 위해 다음과 같은 기기 정보를 자동으로 수집할 수 있습니다:
+    </p>
+    <ul>
+      <li>기기 식별자 (예: Android 광고 ID)</li>
+      <li>기기 모델, OS 버전, 언어 설정</li>
+      <li>IP 주소 및 대략적인 위치 정보</li>
+      <li>광고 관련성 향상을 위한 앱 사용 및 상호작용 데이터</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span> 앱별 광고 현황</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>앱</th><th>광고 유형</th><th>광고 네트워크</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Lexfall</td><td>배너, 전면 광고</td><td>Google AdMob</td></tr>
+          <tr><td>Wedi</td><td>배너, 전면 광고</td><td>Google AdMob</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span> 정보 이용 목적</h2>
+    <p>AdMob이 수집하는 기기 정보는 다음 목적으로만 사용됩니다:</p>
+    <ul>
+      <li>앱 내 관련 광고 표시</li>
+      <li>광고 성과 측정 및 부정 트래픽 방지</li>
+    </ul>
+    <p>
+      당사는 AdMob 운영에 필요한 범위를 초과하여 이용자의 개인정보를
+      제3자에게 판매하거나 공유하지 않습니다.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span> 제3자 서비스</h2>
+    <p>당사 앱은 다음 광고 서비스를 사용합니다:</p>
+    <ul>
+      <li>
+        <strong>Google AdMob</strong> — Google LLC의 광고 플랫폼<br />
+        개인정보처리방침: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>
+      </li>
+    </ul>
+    <p>Google의 데이터 처리 방식은 Google의 자체 개인정보처리방침을 따릅니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span> 이용자 선택권</h2>
+    <p>맞춤 광고 수신을 언제든지 거부할 수 있습니다:</p>
+    <ul>
+      <li>
+        <strong>Android:</strong> 설정 → Google → 광고 → 광고 ID 삭제
+      </li>
+      <li>
+        <a href="https://adssettings.google.com" target="_blank">adssettings.google.com</a>에서
+        광고 환경설정 관리
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span> 아동 개인정보 보호</h2>
+    <p>
+      당사 앱은 만 14세 미만 아동을 대상으로 하지 않습니다.
+      아동이 앱을 통해 개인정보를 제공했다고 판단되는 경우,
+      즉시 아래 이메일로 연락해 주세요.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span> 방침 변경</h2>
+    <p>
+      본 개인정보처리방침은 필요에 따라 업데이트될 수 있습니다.
+      변경 사항은 이 페이지에 시행일과 함께 반영됩니다.
+      변경 후 앱을 계속 이용하시면 변경된 방침에 동의한 것으로 간주됩니다.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">9</span> 문의</h2>
+    <p>
+      개인정보처리방침에 관한 문의는 아래로 연락해 주세요:<br /><br />
+      <strong>K-Brain Games Lab</strong><br />
+      이메일: <a href="mailto:a01065365623@gmail.com">a01065365623@gmail.com</a>
+    </p>
+  </section>
+
+  <p class="updated">시행일: 2025년 5월 27일</p>
+</div>
+
+<script>
+  function setLang(lang, btn) {
+    document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-tabs button').forEach(b => b.classList.remove('active'));
+    document.getElementById(lang).classList.add('active');
+    btn.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
